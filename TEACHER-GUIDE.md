@@ -56,3 +56,7 @@ Students can download a CSV in Learning progress and attach it to an assignment.
 6. Apply a teacher challenge set and test on one additional student device. Check the Back to PlayForge link.
 
 If storage is blocked, the app remains usable and reports session-only records. If the managed Chromebook blocks downloads or the site, consult district IT. The release has been tested in desktop Chromium with Chromebook-sized viewports, not on district hardware.
+
+### Batch 21: following a multi-bank challenge
+
+Select the first point on a rail and choose **Build bank 1**. The checklist below the green displays the required order and highlights the next action. If the next bank is wrong, adjust the first angle (the outgoing angles at subsequent rails follow automatically). Build bank 2, then bank 3 as needed. The numbered F/B markers on the green identify the construction direction and bank number. The final Test shot independently verifies the complete route and reaching the cup, even if a student chooses to test a partially displayed forward construction. On success, select the large Next course button below the green. A backward plan can also be tested once it reaches the ball in the correct reverse sequence. Hidden-order teacher settings suppress the expected rail names in the checklist.
